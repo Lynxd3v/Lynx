@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hey, I'm **Márk** — a 16 year old developer from Hungary<br>
+👋 Hey, I'm **Márk** —Im developer from Hungary<br>
 🔭 I'm currently working on FiveM Scripts and Web Apps<br>
 🛠️ I focus on FiveM server development and web development<br>
 💬 Ask me about Web Development and FiveM Scripting<br>
